@@ -1,0 +1,23 @@
+# Ambiente virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# SQLite
+*.db
+
+# Pytest
+.pytest_cache/
+
+# VSCode
+.vscode/
+
+# ENV
+.env
+
+# Mac/Linux
+.DS_Store
